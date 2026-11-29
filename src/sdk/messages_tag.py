@@ -62,7 +62,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
     def delete(self, account_sid: str, sid: str):
         """
-        Deletes a Message resource from your account. Pass the Message SID with the `.json` suffix.
+        Deletes a Message resource from your account.
         """
         try:
             path_params = {}
@@ -73,7 +73,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
             query_struct_names = []
 
-            url = self.parser.url('/Accounts/:accountSid/Messages/:sid', path_params)
+            url = self.parser.url('/Accounts/:accountSid/Messages/:sid.json', path_params)
 
             options = {}
             options['headers'] = {}
@@ -98,7 +98,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
     def get(self, account_sid: str, sid: str) -> Message:
         """
-        Fetch a specific Message. Pass the Message SID with the `.json` suffix, e.g. `SMxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.json`.
+        Fetch a specific Message.
         """
         try:
             path_params = {}
@@ -109,7 +109,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
             query_struct_names = []
 
-            url = self.parser.url('/Accounts/:accountSid/Messages/:sid', path_params)
+            url = self.parser.url('/Accounts/:accountSid/Messages/:sid.json', path_params)
 
             options = {}
             options['headers'] = {}
@@ -179,7 +179,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
     def update(self, account_sid: str, sid: str, payload: Dict[str, str]) -> Message:
         """
-        Update a Message resource (used to redact Message `body` text and to cancel not-yet-sent messages). Pass the Message SID with the `.json` suffix. Form fields (application/x-www-form-urlencoded): Body (the new body; set to an empty string to redact the text content), Status (`canceled` to cancel a scheduled message).
+        Update a Message resource (used to redact Message `body` text and to cancel not-yet-sent messages). Form fields (application/x-www-form-urlencoded): Body (the new body; set to an empty string to redact the text content), Status (`canceled` to cancel a scheduled message).
         """
         try:
             path_params = {}
@@ -190,7 +190,7 @@ class MessagesTag(sdkgen.TagAbstract):
 
             query_struct_names = []
 
-            url = self.parser.url('/Accounts/:accountSid/Messages/:sid', path_params)
+            url = self.parser.url('/Accounts/:accountSid/Messages/:sid.json', path_params)
 
             options = {}
             options['headers'] = {}

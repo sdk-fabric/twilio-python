@@ -23,7 +23,7 @@ class MediaTag(sdkgen.TagAbstract):
 
     def delete(self, account_sid: str, message_sid: str, sid: str):
         """
-        Delete the Media resource. Pass the Media SID with the `.json` suffix.
+        Delete the Media resource.
         """
         try:
             path_params = {}
@@ -35,7 +35,7 @@ class MediaTag(sdkgen.TagAbstract):
 
             query_struct_names = []
 
-            url = self.parser.url('/Accounts/:accountSid/Messages/:messageSid/Media/:sid', path_params)
+            url = self.parser.url('/Accounts/:accountSid/Messages/:messageSid/Media/:sid.json', path_params)
 
             options = {}
             options['headers'] = {}
@@ -60,7 +60,7 @@ class MediaTag(sdkgen.TagAbstract):
 
     def get(self, account_sid: str, message_sid: str, sid: str) -> Media:
         """
-        Fetch a single Media resource associated with a specific Message resource. Pass the Media SID with the `.json` suffix, e.g. `MExxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx.json`.
+        Fetch a single Media resource associated with a specific Message resource.
         """
         try:
             path_params = {}
@@ -72,7 +72,7 @@ class MediaTag(sdkgen.TagAbstract):
 
             query_struct_names = []
 
-            url = self.parser.url('/Accounts/:accountSid/Messages/:messageSid/Media/:sid', path_params)
+            url = self.parser.url('/Accounts/:accountSid/Messages/:messageSid/Media/:sid.json', path_params)
 
             options = {}
             options['headers'] = {}
